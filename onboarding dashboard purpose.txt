@@ -1,0 +1,7 @@
+The current onboarding dashboard becomes one of three things:
+
+A demo on your portfolio site
+A practice tool where you walk through hypothetical onboarding scenarios as study cases
+A starting point for a real CRM you build later when you have time and clarity
+
+Does that distinction make sense — that the dashboard as a portfolio piece and the dashboard as a real CRM are essentially two different products that happen to share a starting point?
